@@ -2,6 +2,8 @@
 
 A Blender hard-surface study by Zejing Zeng. The two studio renders use the same model and materials.
 
+[View the 5,748-triangle real-time version, wireframe and texture layout](game-study/README.md).
+
 ![Three-quarter view showing both jaws, twin rails and sliding handle](three-quarter.jpg)
 
 I used narrow highlights on the dark blue housing to separate the jaw edges from the base. The second view moves to the handle side so the guide rails, bronze collars and screw are visible between the jaws.
