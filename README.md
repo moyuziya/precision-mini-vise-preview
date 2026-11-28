@@ -2,7 +2,7 @@
 
 A Blender hard-surface study by Zejing Zeng. The two studio renders use the same model and materials.
 
-[View the 5,748-triangle real-time version, wireframe and texture layout](game-study/README.md).
+[View the 7,860-triangle real-time version, wireframe and texture layout](game-study/README.md).
 
 ![Three-quarter view showing both jaws, twin rails and sliding handle](three-quarter.jpg)
 

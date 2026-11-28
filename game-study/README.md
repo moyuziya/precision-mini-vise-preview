@@ -2,7 +2,7 @@
 
 ![Three-quarter view of the navy vise, showing its two jaws, steel rails and adjustment handle](game-prop.jpg)
 
-I adapted my [studio-rendering model](../README.md) to a 5,748-triangle prop in Blender. The two jaws keep their toothed inserts and the rails and screw remain visible between them. The camera below shows the same mesh with its triangle edges.
+I adapted my [studio-rendering model](../README.md) to a 7,860-triangle prop in Blender. The two jaws keep their toothed inserts and the rails and screw remain visible between them. The first image shows the exported GLB after reimport into Blender. The wireframe below shows the triangle edges on the same prop.
 
 ![Wireframe from the same camera](wireframe.jpg)
 
